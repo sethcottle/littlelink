@@ -1,6 +1,12 @@
-name = "littlelink"
-compatibility_date = "2026-01-27"
+name = "littlelink-private"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
 
 [assets]
-directory = "./"
-html_handling = "auto-trailing-slash"
+directory = "."
+binding = "ASSETS"
+run_worker_first = true
+
+[[kv_namespaces]]
+binding = "AUTH_KV"
+id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
