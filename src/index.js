@@ -100,7 +100,7 @@ export default {
     }
 
     // 4. Default: Show login / invite request screen
-    return htmlPage("Private Links — Enter your email to continue or request an invite.", showEmailForm());
+    return htmlPage("Private Links - Enter your email to continue or request an invite.", showEmailForm());
   }
 };
 async function sendEmail(env, { to, subject, body }) {
