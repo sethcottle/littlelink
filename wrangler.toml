@@ -9,4 +9,4 @@ run_worker_first = true
 
 [[kv_namespaces]]
 binding = "AUTH_KV"
-id = "littlelink-auth"
+id = "be824f3bb2eb4763afa87bcb1b23a68c"
