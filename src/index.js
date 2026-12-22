@@ -103,9 +103,12 @@ export default {
     return htmlPage("Private Links — Enter your email to continue or request an invite.", showEmailForm());
   }
 };
-
 async function sendEmail(env, { to, subject, body }) {
-  await fetch(env.GAS_WEBHOOK_URL, {
+  if (!env.GAS_WEBHOOK_URL) {
+    throw new Error("GAS_WEBHOOK_URL secret is not set in Cloudflare Worker settings.");
+  }
+
+  const res = await fetch(env.GAS_WEBHOOK_URL, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
@@ -115,6 +118,10 @@ async function sendEmail(env, { to, subject, body }) {
       body
     })
   });
+
+  if (!res.ok) {
+    throw new Error(`Google Apps Script error: ${res.status}`);
+  }
 }
 
 function getCookie(header, name) {
