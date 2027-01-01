@@ -1,6 +1,9 @@
 # LittleLink Version History
 
-## Current Version: v3.11.0
+## Current Version: v3.11.1
+
+### v3.11.1 - 01/01/2027
+- Icons: replaced the last three raster-wrapped SVGs (`apple-podcasts-alt.svg`, `hashnode.svg`, `notion.svg`) containing embedded base64 PNGs with clean pure-vector SVGs (80.2 KB → 3.8 KB, -95.3%).
 
 ### v3.11.0 - 07/28/2026
 - Google icon refresh (2025/2026 redesigns): new buttons for Google, Google Calendar, Google Chat, Google Docs, Google Forms, Gmail, Google Meet, Google Photos, Google Sheets, and Google Slides; updated the Google Drive icon. Added a dedicated `.button-yt-music` class for YouTube Music.
